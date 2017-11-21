@@ -1,14 +1,18 @@
-Welcome to the NetReset wiki!
+# Welcome to the NetReset wiki!
 
-This PowerShell script was made to combat the annoyances of hotel networks constantly dropping my connection.  It may have more use cases, feel free to tinker.
+### This PowerShell script was made to combat the annoyances of hotel networks constantly dropping my connection.  It may have more use cases, feel free to tinker.
 
-Features:
+### Features:
 Creates a log file per interface being monitored.
+
 Does not create any additional network traffic, conditions are based on interface status'.
-If you connection gets dropped, you wont skip a beat. Connection almost instantly restored.
 
-The script runs out of the box, 
+If your connection gets dropped, you won't skip a beat. Connection will almost instantly restored.
 
-[NetRest-v2.2.ps1]
-Select desired interface
-Enjoy!
+## The script runs out of the box, 
+
+`NetRest-v2.2.ps1`
+
+`Select desired interface`
+
+`Enjoy!`
